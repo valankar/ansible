@@ -1,0 +1,8 @@
+[Unit]
+Description=Kopia
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=kopia snapshot create --no-progress /home
+ExecStart=curl -fsS -m 10 --retry 5 -o /dev/null https://URL

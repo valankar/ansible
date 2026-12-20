@@ -1,5 +1,5 @@
 [Unit]
-Description=System updates
+Description=Kopia
 
 [Timer]
 OnCalendar=daily

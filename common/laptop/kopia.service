@@ -14,4 +14,3 @@ TimeoutStopSec=60s
 Environment="HC_URL=https://hc-ping.com/URL"
 ExecStart=/usr/bin/kopia snapshot create --no-progress /home
 ExecStart=/usr/bin/curl -fsS -m 10 --retry 5 -o /dev/null ${HC_URL}
-ExecStopPost=/bin/sh -c 'if [ "$SERVICE_RESULT" != "success" ]; then /usr/bin/curl -fsS -m 10 --retry 5 -o /dev/null ${HC_URL}/fail; fi'

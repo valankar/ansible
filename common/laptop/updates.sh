@@ -30,7 +30,6 @@ fi
 if command -v flatpak >/dev/null; then
   flatpak update --noninteractive -y 2>&1 | tee -a $LOGFILE
 fi
-cachyos-rate-mirrors
 pacman -Syu --noconfirm --noprogressbar 2>&1 | tee -a $LOGFILE
 # Remove orphans
 if orphans=$(pacman -Qdtq); then
